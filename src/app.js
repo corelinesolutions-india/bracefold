@@ -78,8 +78,7 @@
       const ta = document.createElement("textarea");
       ta.value = text;
       ta.setAttribute("readonly", "");
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
+      ta.className = "sr-copy";
       document.body.appendChild(ta);
       ta.select();
       let ok = false;

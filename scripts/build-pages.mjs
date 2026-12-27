@@ -97,7 +97,7 @@ function tool(p) {
   let body = "";
   if (p.mode === "diff") {
     body = '<div class="inspector">' + inputPane("Left JSON (original)", "input-a", "gutter-a") + inputPane("Right JSON (changed)", "input-b", "gutter-b") + "</div>" +
-      '<section class="pane" style="margin-top:12px" aria-label="Structural diff"><div class="pane-head"><span class="pane-title"><span class="dot" aria-hidden="true"></span>Structural diff</span><div class="pane-tools diff-summary" id="diff-summary"></div></div>' +
+      '<section class="pane pane-gap" aria-label="Structural diff"><div class="pane-head"><span class="pane-title"><span class="dot" aria-hidden="true"></span>Structural diff</span><div class="pane-tools diff-summary" id="diff-summary"></div></div>' +
       '<div class="option-row"><span class="option-label">Key order</span><div class="pill-group" role="group" aria-label="Key order handling"><button type="button" class="pill" data-order="independent" aria-pressed="true">Ignore Key Order</button><button type="button" class="pill" data-order="sensitive" aria-pressed="false">Check Key Order</button></div><button type="button" class="btn" id="btn-clear">Clear</button></div>' +
       '<ol class="diff-list" id="diff-list" aria-live="polite"></ol></section>';
   } else if (p.mode === "csv") {
